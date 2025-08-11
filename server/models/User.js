@@ -30,6 +30,11 @@ const userSchema = new mongoose.Schema({
   savedDestinations: [{
     type: String
   }],
+  role: {
+    type: String,
+    enum: ['user', 'admin'],
+    default: 'user' // default role is user
+  },
   createdAt: {
     type: Date,
     default: Date.now

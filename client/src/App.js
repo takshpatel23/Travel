@@ -6,6 +6,9 @@ import { TripProvider } from './contexts/TripContext';
 import TripDetails from "./pages/TripDetails";
 
 
+
+
+
 // Components
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';

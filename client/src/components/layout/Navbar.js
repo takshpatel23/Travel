@@ -37,7 +37,7 @@ const Navbar = () => {
     { name: 'Dashboard', path: '/dashboard', icon: Globe },
     { name: 'My Trips', path: '/my-trips', icon: MapPin },
     { name: 'City Search', path: '/search/cities', icon: Search },
-    { name: 'Activities', path: '/search/activities', icon: Calendar },
+    // { name: 'Activities', path: '/search/activities', icon: Calendar },
   ];
 
   return (

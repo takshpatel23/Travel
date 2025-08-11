@@ -5,6 +5,8 @@ const helmet = require('helmet');
 const morgan = require('morgan');
 require('dotenv').config();
 
+// Import routes BEFORE usage
+const cityRoutes = require('./routes/cities');
 const authRoutes = require('./routes/auth');
 const tripRoutes = require('./routes/trips');
 const itineraryRoutes = require('./routes/itinerary');
@@ -29,7 +31,9 @@ mongoose
   .then(() => console.log('Connected to MongoDB'))
   .catch((err) => console.error('MongoDB connection error:', err));
 
-// Routes
+// Routes (only one use for /api/cities)
+app.use('/api/cities', cityRoutes);
+app.use('/api/admin', require('./routes/admin'));
 app.use('/api/auth', authRoutes);
 app.use('/api/trips', tripRoutes);
 app.use('/api/itinerary', itineraryRoutes);
