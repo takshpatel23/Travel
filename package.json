@@ -1,0 +1,19 @@
+{
+  "name": "globetrotter",
+  "version": "1.0.0",
+  "description": "Personalized Travel Planning Application",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "set PORT=5001 && cd server && npm run dev",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": ["travel", "planning", "itinerary", "react", "nodejs"],
+  "author": "GlobeTrotter Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
