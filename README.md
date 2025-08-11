@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌍 GlobeTrotter - Personalized Travel Planning
 
 A comprehensive travel planning application with AI-powered itinerary generation, budget tracking, and destination discovery.
@@ -239,3 +240,6 @@ For support and questions:
 **Happy Traveling! ✈️🌍**
 
 Built with ❤️ by the GlobeTrotter Team
+=======
+# Travel
+>>>>>>> 1f3148d67e2c55c9238aa8aa24643aa34f7961d1
